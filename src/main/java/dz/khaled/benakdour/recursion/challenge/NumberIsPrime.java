@@ -31,9 +31,6 @@ public class NumberIsPrime {
         } finally {
             scanner.close();
         }
-
-
-
     }
 
     private boolean isPrime(int numberIsPrime, int divisor) {
