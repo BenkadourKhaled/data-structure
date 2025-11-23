@@ -14,13 +14,13 @@ import java.util.Scanner;
 public class SameFirstAndLastCharacters {
 
 
-    public static void main (String[] args)
-    {
+    public static void main (String[] args) {
         Scanner scanner = new Scanner(System.in);
         String str = scanner.nextLine();
         int n = str.length();
         System.out.print("Total substrings with same First and Last Characters : "+ CountSubstring(str, 0, n - 1, n));
     }
+
     static int CountSubstring(String str, int i, int j, int n)
     {
         if (n == 1) {
