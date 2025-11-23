@@ -9,10 +9,8 @@ import java.util.Scanner;
  * @Email : BENKKADOUR.KHALED@GMAIL.COM
  * @DATE : (23/11/2025)
  * @TIME : (09:28)
- * @Project_Name : GESTION-CABINET-MEDICAL
  */
 public class SameFirstAndLastCharacters {
-
 
     public static void main (String[] args) {
         Scanner scanner = new Scanner(System.in);
@@ -38,5 +36,4 @@ public class SameFirstAndLastCharacters {
         }
         return res;
     }
-
 }
